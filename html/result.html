@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results</title>
+    <link rel="stylesheet" href="../css/resultcss.css">
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+    <div class="top-nav">
+        <span class="guild-name">
+            <img src="../imgs/wmglogo.png" class="guild-logo">
+            Webmasters Guild
+        </span>
+    </div>
+    <div class="window">
+        <img src="../imgs/excl.png" class="sticker">
+        <div class="title-bar">
+            <div class="buttons">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="title">CONGRATULATIONS</div>
+        </div>
+
+        <div class="content">
+            <div class="profile-section">
+                <div class="camera-box">
+                    <video id="webcam" autoplay playsinline></video>
+                </div>
+                <div class="user-info">
+                    <h2>Jane Doe</h2>
+                    <p>BSCS-1</p>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <p id="leaderboard-text" class="leaderboard-text"></p>
+                <div class="overall-score">
+                    <h1>1.25</h1>
+                    <span>OVERALL</span>
+                </div>
+
+                <div class="mini-stats">
+                    <div class="stat">
+                        <span id="final-wpm">6</span>
+                        <label>WPM</label>
+                    </div>
+                    <div class="stat">
+                        <span id="final-accuracy">90%</span>
+                        <label>Accuracy</label>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <a href="leaderboard.html">
+                        <button class="btn-text">LEADERBOARD</button>
+                    </a>
+                    <a href="../index.html" class="btn-red">HOMEPAGE</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/resultjs.js"></script>
+</body>
+
+</html>

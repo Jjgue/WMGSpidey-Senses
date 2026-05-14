@@ -1,0 +1,289 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+
+    /* Background logic */
+    background-image: url('../imgs/bg.png');
+    /* Replace with your actual background file name */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+ font-family: 'octo', sans-serif;
+
+    /* Centering the window */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+ 
+@font-face {
+    font-family: 'octo';
+    src: url('../font/octo.ttf') format('truetype');
+}
+
+.window {
+    width: 650px;
+    background: #001f33;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.title-bar {
+    background: #1a3240;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.red {
+    background: #ff5f56;
+}
+
+.yellow {
+    background: #ffbd2e;
+}
+
+.green {
+    background: #27c93f;
+}
+
+.title {
+    color: #8fa3ad;
+    margin-left: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-family: "Arial", Helvetica, sans-serif;
+
+}
+
+.content {
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+    background: #030d13;
+    background-image: url('../imgs/windowbg.png');
+    background-size: 105%;
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.profile-section {
+    width: 45%;
+}
+
+.camera-box {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #111;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+#webcam {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+}
+
+.user-info h2 {
+    color: white;
+    margin: 5px 0;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #feffdd, #b4dbe1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.user-info p {
+    color: #8fa3ad;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.stats-section {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.leaderboard-text {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #feffdd, #b4dbe1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+.overall-score h1 {
+    color: white;
+    font-size: 80px;
+    margin: 0;
+    line-height: 1;
+    background: linear-gradient(to bottom, #feffdd, #b4dbe1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.overall-score span {
+    color: #8fa3ad;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.mini-stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    color: #8fa3ad;
+}
+
+.stat span {
+    color: white;
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+    background: linear-gradient(to bottom, #feffdd, #b4dbe1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.stat label {
+    color: #8fa3ad;
+    font-size: 12px;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-text {
+    background: none;
+    border: none;
+    background-color: #ff1e1e;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    transform: translateY(8px);
+}
+
+.sticker {
+    /* 1. Remove from the layout flow */
+    position: absolute;
+
+    /* 2. Position it (e.g., bottom right corner) */
+    bottom: 190px;
+    left: 620px;
+
+    width: 130px;
+    transform: rotate(-20deg);
+
+    /* 4. Layering */
+    z-index: 10;
+
+    pointer-events: none;
+
+    filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+.btn-text:hover {
+    background-image: linear-gradient(to bottom, #004cff, #ff0379, #ff0303);
+    background-position: right center;
+    transform: scale(1.00) translateY(4px);
+    filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.3));
+}
+
+.btn-text:active {
+
+    transform: translateY(2px);
+    box-shadow: none;
+
+}
+
+.guild-logo {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+    transform: translateY(12px);
+
+}
+
+.top-nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.guild-name {
+    transform: translateY(-20px);
+    font-weight: bold;
+    font-size: 1.0rem;
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn-red {
+    width: 180px;
+    background-color: #e62429;
+    color: white;
+    padding: 12px;
+    font-size: 1.2rem;
+    font-family: 'octo', Helvetica, sans-serif;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 4px 0px #b01b1f;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    text-decoration: none;
+}
+
+.btn-red:hover {
+    background-image: linear-gradient(to bottom, #ff3300, #ff035f);
+    background-position: right center;
+    transform: scale(1.05) translateY(-4px);
+    filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.3));
+}
+
+.btn-red:active {
+    transform: translateY(2px);
+    box-shadow: none;
+
+}
