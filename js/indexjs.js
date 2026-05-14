@@ -12,11 +12,29 @@ document.addEventListener('DOMContentLoaded', () => {
     firebase.initializeApp(firebaseConfig);
     const db = firebase.firestore();
 
+    const startBtn = document.getElementById('start-btn');
     const adminTrigger = document.getElementById('admin-trigger');
     const adminModal = document.getElementById('admin-modal');
     const closeBtn = document.getElementById('close-btn');
     const resetBtn = document.getElementById('reset-btn');
     const passwordInput = document.getElementById('admin-password');
+
+    if (startBtn) {
+        startBtn.addEventListener('click', (e) => {
+            e.preventDefault(); 
+
+            const nameInput = document.getElementById('user-name');
+            const courseInput = document.getElementById('user-course');
+
+            if (nameInput.value.trim() && courseInput.value.trim()) {
+                localStorage.setItem('playerName', nameInput.value);
+                localStorage.setItem('playerCourse', courseInput.value);
+                window.location.href = "html/typing.html";
+            } else {
+                alert("Please fill in both fields!");
+            }
+        });
+    }
 
     if (adminTrigger) {
         adminTrigger.addEventListener('click', () => {
