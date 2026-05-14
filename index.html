@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spidey-Senses</title>
+    <link rel="stylesheet" href="css/indexcss.css">
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+    <div class="background" style="background-image: url('imgs/bg.png');">
+        <!-- New Top Navigation Bar -->
+        <div class="top-nav">
+            <span class="guild-name" id="admin-trigger" style="cursor: pointer;">
+                <img src="imgs/wmglogo.png" alt="Logo" class="guild-logo">
+                Webmasters Guild
+            </span>
+            <a href="html/leaderboard.html" class="leaderboard-link">LEADERBOARD</a>
+        </div>
+
+        <div id="admin-modal" class="modal">
+            <div class="modal-content">
+                <h3>Admin Command Center</h3>
+                <input type="password" id="admin-password" placeholder="Enter Admin Password">
+                <div class="modal-buttons">
+                    <button id="reset-btn" class="danger-btn">RESET LEADERBOARD</button>
+                    <button id="close-btn">CANCEL</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="central-box">
+            <div class="central-innerbox">
+                <!-- Main Header Section -->
+                <div class="header-container">
+                    <h1 class="main-title">SPIDEY SENSES</h1>
+                    <p class="subtitle">Ready to test out your ultra-instincts?</p>
+                </div>
+
+                <input id="user-name" class="input" type="text" placeholder="Insert Nickname.." required>
+                <input id="user-course" class="input" type="text" placeholder="Insert Course.." required>
+
+                <div class="button-wrapper">
+                    <button class="buttons" id="start-btn">START</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/indexjs.js"></script>
+</body>
+
+</html>
